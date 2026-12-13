@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak — Kreyativ</title>
+  <meta name="description" content="Kontakte Kreyativ pou pwodwi ou pesonalize: sak, mugs, pòtfolyo, plim, revèy.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">K</span> Kreyativ
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Akèy</a>
+        <a href="pwodwi.html">Pwodwi</a>
+        <a href="kontak.html" class="active">Kontak</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Meni">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Kontakte nou</h1>
+      <p>Di sa ki ou vle pesonalize a, epi nou t ap reponn ou nan 24èdtan.</p>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2>Enfòmasyon dirèk</h2>
+        <p>Ou ka tou rele nou oswa voye yon imèl dirèkteman.</p>
+        <ul class="contact-list">
+          <li>📞 <a href="tel:+50900000000">+509 0000 0000</a></li>
+          <li>✉️ <a href="mailto:info@kreyativ.ht">info@kreyativ.ht</a></li>
+          <li>📍 Ri Prensipal, Pòtoprens, Ayiti</li>
+          <li>🕗 Lendi — Samdi, 8:00 AM – 5:00 PM</li>
+        </ul>
+        <div class="why-us">
+          <h3>Poukiji chwazi nou?</h3>
+          <ul>
+            <li>✔ Desen gratis pou kòmand 3 atik oswa plis</li>
+            <li>✔ Apèsi anvan nou enprime — pa gen sipriz</li>
+            <li>✔ Livrezon nan tout Pòtoprens</li>
+          </ul>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <label>
+          Non ou
+          <input type="text" name="name" placeholder="Non konplè ou" required>
+        </label>
+        <label>
+          Imèl ou
+          <input type="email" name="email" placeholder="ou@egzanp.com" required>
+        </label>
+        <label>
+          Telefòn ou
+          <input type="tel" name="phone" placeholder="+509 ...">
+        </label>
+        <label>
+          Pwodwi a
+          <select name="product">
+            <option>Sak / Sac à dos</option>
+            <option>Mug</option>
+            <option>Pòtfolyo</option>
+            <option>Plim</option>
+            <option>Revèy</option>
+            <option>Pakèt kado</option>
+            <option>Lòt</option>
+          </select>
+        </label>
+        <label>
+          Mesaj ou
+          <textarea name="message" rows="4" placeholder="Di nou sa ki ou vle a..." required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary btn-full">Voye mesaj la</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <p>© 2025 Kreyativ — Pesonalizasyon kado & aksè. Tout dwa rezève.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="WhatsApp">wa</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
