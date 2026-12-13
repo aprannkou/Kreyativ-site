@@ -13,6 +13,13 @@ navLinks.querySelectorAll('a').forEach((link) => {
   });
 });
 
+if ('scrollRestoration' in history) {
+  history.scrollRestoration = 'manual';
+}
+window.addEventListener('load', () => {
+  window.scrollTo(0, 0);
+});
+
 const form = document.getElementById('contactForm');
 if (form) {
   const note = document.getElementById('formNote');
