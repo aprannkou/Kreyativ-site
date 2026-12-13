@@ -1,0 +1,25 @@
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+
+hamburger.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+  hamburger.classList.toggle('open');
+});
+
+navLinks.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    hamburger.classList.remove('open');
+  });
+});
+
+const form = document.getElementById('contactForm');
+const note = document.getElementById('formNote');
+
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const data = new FormData(form);
+  const name = data.get('name').trim();
+  note.textContent = `Mèsi, ${name}! Nou t ap resevwa mesaj ou — nou ap reponn ou nan 24èdtan.`;
+  form.reset();
+});
